@@ -11,6 +11,7 @@ body {
 	background-size: cover;
 	background-attachment: fixed;
 	margin: 0;
+	margin-top: -1%;
 }
 .nozoomers {
 	display: none;
@@ -27,11 +28,7 @@ body {
 	margin-top: -5%;
 	margin-right: -20%;
 }
-.card h2 {
-	margin-bottom: 22%;
-	text-align: center;
-	margin-left: -70%;
-}
+.card h2 {margin-bottom: 22%; text-align: center; margin-left: -70%;}
 .card img {
 	display: block;
 	position: relative;
@@ -73,11 +70,15 @@ li {
 .foot {
 	margin-top: 5%;
 	width: 100%;
+	display: inline-block;
+	position: absolute;
+	/*! justify-content: center; */
+	/*! align-content: center; */
 }
 .buttons {
 	display: flex;
 	background: url('assets/bar1.webp');
-	background-size: 100%;
+	background-size: auto;
 	width: 100%;
 }
 .buttons > img {
@@ -92,10 +93,11 @@ a {
 }
 footer {
 	background: url('assets/infobar.webp') no-repeat;
-	background-size: 100%;
+	background-size: cover;
 	width: 100%;
 	position: relative;
   margin-top: -0.7%;
+	/*! margin-left: 2%; */
 }
 marquee {
 	width: 85%;
@@ -121,10 +123,11 @@ marquee {
 		font-size: larger;
 	}
 	.foot {
-		margin-top: -0.4%;
+		margin-top: 0.5%;
 	}
 	.buttons {
-		background-size: 70%;
+		/*! background-size: 70%; */
+		margin-top: 5%;
 	}
 	a {
 		margin-left: 10%;
@@ -151,10 +154,11 @@ marquee {
 		margin-top: 0.5%;
 	}
 	.foot {
-		margin-top: 4%;
+		/*! margin-top: 4%; */
 	}
 	.buttons {
-		background-size: 100%
+		background-size: cover;
+		margin-top: 10%;
 	}
 	footer {
 		margin-top: 0.2%;
@@ -164,7 +168,36 @@ marquee {
 	}
 }
 @media only screen and (max-width: 1240px) {
-	.nozoomers {
+	html {
+		scroll-margin: 0;
+	}
+	.buttons { 
+		display: none
+	}
+	footer {
+		margin-top: -2%;
+		background: white
+	}
+	.parent {
+		margin-left: 10%;
+		margin-top: 5%
+	}
+	.rules {
+		margin-left: 0;
+		margin-top: 80%;
+		width: 95%;
+		rotate: 0deg;
+		position: absolute;
+	}
+	ol {
+		color: white;
+	}
+	marquee {
+		width: 100%;
+		margin: 0;
+		font-size: small;
+	}
+	/* .nozoomers {
 		padding: 2%;
 		overflow: hidden;
 		font-family: kab;
@@ -177,5 +210,5 @@ marquee {
 		width: 100%;
 		top: 0;
 		font-size: small;
-	}
+	}*/
 }
