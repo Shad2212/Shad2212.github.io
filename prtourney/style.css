@@ -1,0 +1,181 @@
+@font-face {
+	font-family: 'kab';
+	src: url('fonts/kab_plain.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'arial';
+	src: url('fonts/arial.ttf') format('truetype');
+}
+body {
+	background: url("assets/backdrop.webp") no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+	margin: 0;
+}
+.nozoomers {
+	display: none;
+}
+.parent {
+	position: absolute;
+	display: inline-flex;
+	margin-top: -15%;
+	margin-left: 3%;
+}
+.card {
+	font-family: kab;
+	position: relative;
+	margin-top: -5%;
+	margin-right: -20%;
+}
+.card h2 {
+	margin-bottom: 22%;
+	text-align: center;
+	margin-left: -70%;
+}
+.card img {
+	display: block;
+	position: relative;
+	width: 30%;
+	margin-top: -25%;
+	transition-duration: 0.5s;
+}
+.card img:hover {
+	transform: translateY(-25%) rotateZ(15deg);
+	transition-duration: 0.5s;
+}
+.rules {
+	rotate: -5deg;
+	width: 40%;
+	margin-left: 58%;
+	margin-top: 19%;
+/*	border: 1px solid red; */
+	font-family: kab;
+}
+.active {
+	color: #FFBB11;
+	scale: 1.25;
+	margin-bottom: -3%;
+}
+ol {
+	list-style-type: decimal;
+	color: white;
+	font-size: small;
+}; /*idk what black magic this semicolon does but removing it breaks the list number cuz?????????*/
+li {
+	padding: 0;
+	color: white;
+	width 10%;
+	height: 5%;
+	justify-content: center;
+	overflow: hidden;
+	margin-bottom: -10%;
+}
+.foot {
+	margin-top: 5%;
+	width: 100%;
+}
+.buttons {
+	display: flex;
+	background: url('assets/bar1.webp');
+	background-size: 100%;
+	width: 100%;
+}
+.buttons > img {
+	width: 100%;
+}
+a {
+	display: inline-flex;
+	margin-left: 8%;
+	font-family: kab;
+	align-content: center;
+	align-items: center;
+}
+footer {
+	background: url('assets/infobar.webp') no-repeat;
+	background-size: 100%;
+	width: 100%;
+	position: relative;
+  margin-top: -0.7%;
+}
+marquee {
+	width: 85%;
+	margin-left: 10.5%;
+	margin-top: 0.5%;
+	font-family: sans;
+	font-weight: 900;
+}
+
+/* I HATE RESPONSIVE DESIGNS */
+@media only screen and (min-width: 1920px) {
+	body {
+		font-size: large;
+	}
+	.parent {
+		width: 80%
+	}
+	.card {
+		margin-top: 0;
+		width: 40%;
+	}
+	ol {
+		font-size: larger;
+	}
+	.foot {
+		margin-top: -0.4%;
+	}
+	.buttons {
+		background-size: 70%;
+	}
+	a {
+		margin-left: 10%;
+		font-size: large;
+	}
+	marquee {
+		font-size: large;
+	}
+}
+
+@media only screen and (min-width: 3840px) {
+	body {
+		font-size: xx-large
+	}
+	.parent {
+		width: 80%
+	}
+	ol {
+		font-size: xx-larger;
+	}
+	a {
+		font-size: xx-large;
+		margin-left: 10%;
+		margin-top: 0.5%;
+	}
+	.foot {
+		margin-top: 4%;
+	}
+	.buttons {
+		background-size: 100%
+	}
+	footer {
+		margin-top: 0.2%;
+	}
+	marquee {
+		font-size: xx-large;
+	}
+}
+@media only screen and (max-width: 1240px) {
+	.nozoomers {
+		padding: 2%;
+		overflow: hidden;
+		font-family: kab;
+		display: block;
+		position: fixed;
+		z-index: 99;
+		background: black;
+		color: white;
+		height: 100%;
+		width: 100%;
+		top: 0;
+		font-size: small;
+	}
+}

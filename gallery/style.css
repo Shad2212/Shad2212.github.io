@@ -86,6 +86,7 @@ header > a:hover {
 #selectedPic {
   max-width: 80%;
   cursor: default;
+  max-height: 90%;
 }
 #selectedPic:hover {
   transform: scale(1);

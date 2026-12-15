@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Readme</title>
+    <style>
+      body {
+        color: white;
+        background: black;
+        font-family: monospace;
+      }
+      h2, h1 {
+        text-align: center;
+      }
+      div {
+        width: 50%;
+        padding: 20px;
+        border: 1px solid white;
+        margin-left: 24%;
+      }
+	  img {
+		max-width: 40%;
+	  }
+    </style>
+  </head>
+  <body>
+    <div>
+    <h1>Apoc car fixes</h1>
+    <p>this mod aims to fix some small yet annoying issues some models have here are the changes:
+      <ol>
+		<li>wombat typhoon
+				<ul>
+				<li>added the manifold_glow_chrome shader to exhaust swaps 01, 02 and 03 with proper uv mapping</li>
+				</ul>
+		</li>
+		<li>ozutsu ronin
+				<ul>
+					<li>fixed broken uv and normals on swp02 front bumper</li>
+					<li>added cyan boost flame override</li>
+				</ul>
+		</li>
+		<li>voodoo ridgetail
+				<ul>
+						<li>swp00 roll cage is now paintable</li>
+						<li>swp01 roll cage is now matte black </li>
+						<li>swp02 roll cage is now chrome </li>
+						<li>swp01 side skirt is also paintable </li>
+				</ul>
+		</li>
+		<li>patriot p10
+				<ul>
+						<li>fixed a uv issue across all rear bumpers on the right side of the fender <img src="./pics/p10fixbefore.png">
+								<img src="./pics/p10after.png"></li>
+						<li>fixed broken normals on the swp02 front bumper <br> <img src="./pics/p10fixbefore2.png"> <img src="./pics/p10after2.png">
+						</li>
+				</ul>
+				
+		</li>
+		<li>voodoo orbiter
+				<ul>
+						<li>adjusted fitment for the wider arches (clips with swp01)
+								<img src="./pics/orbiterfix.png"></li>
+				</ul>
+				
+		</li>
+      </ol>
+    </p>
+	<h2>installing</h2>
+	<ol>
+		<li>unpack your ms3patchv0106.psarc with your tool of choice</li>
+		<li>drop the rpks inside the zip under the vehicles folder</li>
+		<li>repack & replace</li>
+		<li>profit!</li>
+	</ol>
+    <h2>Troubleshooting</h2>
+    <ul>
+      <li>my game crashes on boot what should i do?</li>
+      <p>the game is generally flaky and tends to crash when it wants to minimize the risk of crashes do these: 
+	  <ul>
+			  <li>clean up /dev_hdd1/ caches</li>
+			  <li>run integrity checks on the psarc and make sure whatever tool you used does NOT break file paths</li>
+			  <li>avoid conflicting mods and avoid touching ms3.psarc at all costs</li>
+			  <li>check the integrity of your copy of the game as a corrupted iso/install will lead to crashes</li>
+	  </ul>
+	  </p>
+    </ul>
+    </div>
+  </body>
+</html>

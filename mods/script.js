@@ -1,6 +1,6 @@
 var imageIndexes = [];
 
-for(var i = 0; i <= 78; i++){
+for(var i = 0; i <= 113; i++){
 	imageIndexes.push(i);
 };
 

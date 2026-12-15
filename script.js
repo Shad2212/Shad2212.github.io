@@ -147,7 +147,7 @@ const quotes = [
 	'All the signs I don\'t read',
 ];
 
-for(var i = 0; i <= 78; i++){
+for(var i = 0; i <= 113; i++){
 	imageIndexes.push(i);
 };
 
